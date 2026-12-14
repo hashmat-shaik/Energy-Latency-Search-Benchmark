@@ -1,6 +1,6 @@
 # Energy-Latency Search Benchmark
 
-![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
@@ -67,8 +67,8 @@ Where each method looks on the energy-latency landscape (darker background = low
 
 1. Clone this repository or download the project files into a single directory:
    ```bash
-   git clone https://github.com/your-username/energy-latency-benchmark.git
-   cd energy-latency-benchmark
+   git clone https://github.com/hashmat-shaik/Energy-Latency-Search-Benchmark.git
+   cd Energy-Latency-Search-Benchmark
    ```
 
 2. *(Optional)* Create and activate a virtual environment:
@@ -142,7 +142,7 @@ Where each method looks on the energy-latency landscape (darker background = low
 
 ## License
 
-This project is licensed under the MIT License — see the `LICENSE.md` file for details.
+This project is licensed under the MIT License — see the `LICENSE` file for details.
 
 ## Acknowledgments
 
